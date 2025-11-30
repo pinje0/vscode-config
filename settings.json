@@ -1,0 +1,406 @@
+{
+  "color-highlight.sass.includePaths": [],
+  "highlight-matching-tag.styles": {
+    "opening": {
+      "name": {
+        "underline": "rgb(255,255,0)",
+        "highlight": "rgba(75, 0, 130,5)"
+      }
+    }
+  },
+  "highlight-matching-tag.highlightSelfClosing": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    // "editor.formatOnSave": false
+    "editor.formatOnSave": true
+  },
+  "[python]": {
+    "editor.formatOnType": true,
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+  "[php]": {
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4, // Change to your desired tab size
+    "editor.insertSpaces": true // Use spaces instead of tabs
+  },
+  "[go]": {
+    // "editor.formatOnSave": false,
+    // "editor.codeActionsOnSave": {
+    //   "source.organizeImports": "never"
+    // }
+
+    "editor.insertSpaces": true,
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "golang.go"
+  },
+  "[blade]": {
+    "editor.defaultFormatter": "shufo.vscode-blade-formatter"
+  },
+  "bladeFormatter.format.indentSize": 2,
+  "bladeFormatter.format.wrapAttributes": "force-expand-multiline",
+  "bladeFormatter.format.noMultipleEmptyLines": true,
+  "bladeFormatter.format.sortTailwindcssClasses": true,
+  "go.formatTool": "gofmt",
+  "intelephense.format.enable": true,
+  "[jinja-html]": {
+    "editor.defaultFormatter": "vscode.emmet",
+    "editor.formatOnSave": true
+  },
+  "editor.formatOnSave": true,
+  "prettier.tabWidth": 2,
+  "discord.detailsIdling": "💤Idling",
+  "discord.largeImageIdling": "💤Idling",
+  "discord.lowerDetailsIdling": "💤Idling",
+  "discord.largeImage": "✏️Editing a {LANG} file",
+  "discord.detailsEditing": "✏️Editing {file_name}",
+  "discord.lowerDetailsEditing": "📁Workspace: {workspace}",
+  "discord.detailsDebugging": "🐞Debugging {file_name}",
+  "discord.lowerDetailsDebugging": "🐞Debugging: {workspace}",
+  "liveServer.settings.donotShowInfoMsg": true,
+  "isort.args": ["--profile", "black"],
+  "code-runner.runInTerminal": true,
+  "code-runner.clearPreviousOutput": false,
+  "code-runner.executorMap": {
+    "typescript": "bun $fullFileName",
+    "c": "clear; cd $dir && gcc $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+    "cpp": "clear; cd $dir && g++ $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt"
+  },
+  "code-runner.languageIdToFileExtensionMap": {
+    "bat": ".bat",
+    "powershell": ".ps1",
+    "typescript": ".ts"
+  },
+  "files.autoSave": "afterDelay",
+  //* background manga
+  // "background.windowBackgrounds": ["https://raw.githubusercontent.com/pinje0/pinje0/main/vscode-bg.jpg"],
+  // "background.backgroundAlignment": ["Manual", "Center Center", "Center Center", "Center Center"],
+  // "background.backgroundSize": ["Manual", "Cover", "Cover", "Cover"],
+  // "background.backgroundSizeValue": ["20%", "100%", "100%", "100%"],
+  // "background.backgroundAlignmentValue": ["98.9% 96.3%", "50%", "50%", "50%"],
+
+  // background new
+  // "background.fullscreen": {
+  //     "image": "https://raw.githubusercontent.com/pinje0/pinje0/main/96668523_p0.jpg", // url of your image
+  //     // "image": ["https://pathtoimage.png"], // An array may be useful when set interval for carousel
+  //     "opacity": 0.95, // 0.85 ~ 0.95 recommended
+  //     "size": "cover", // also css, `cover` to self-adaption (recommended)，or `contain`、`200px 200px`
+  //     "position": "center", // alias to `background-position`, default `center`
+  //     "interval": 0 // seconds of interval for carousel, default `0` to disabled.
+  // },
+
+  "liveServer.settings.donotVerifyTags": true,
+  "security.workspace.trust.untrustedFiles": "open",
+  "python.formatting.provider": "black",
+  "better-comments.highlightPlainText": true,
+  "better-comments.tags": [
+    {
+      "tag": "!",
+      "color": "#FF2D00",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "?",
+      // "color": "#FFC0CB",
+      "color": "#9575DE",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "//",
+      "color": "#474747",
+      "strikethrough": true,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "todo",
+      "color": "#FF8C00",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "*",
+      // "color": "#98C379",
+      "color": "#FFC0CB",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    }
+  ],
+  "liveSassCompile.settings.formats": [
+    {
+      "format": "expanded",
+      "extensionName": ".css",
+      "savePath": "css",
+      "savePathReplacementPairs": null
+    }
+  ],
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "json.schemas": [],
+  "vscord.status.problems.enabled": false,
+  "vscord.status.details.text.debugging": "🐞Debugging {file_name}{file_extension}",
+  "vscord.status.details.text.editing": "天使の死体の上で",
+  "vscord.status.details.text.notInFile": "💤Idling - 疲れた",
+  "vscord.status.details.text.viewing": "天使の死体の上で",
+  "vscord.status.state.idle.enabled": false,
+  "vscord.status.state.text.debugging": "📁Workspace: {workspace}",
+  "vscord.status.state.text.editing": "✏️Editing: {file_name}{file_extension}",
+  "vscord.status.state.text.noWorkspaceFound": "📁No workspace.",
+  "vscord.status.image.large.editing.text": "✏️Editing a {LANG} file",
+  "vscord.status.image.large.debugging.text": "🐞Debugging a {LANG} file",
+  "vscord.status.state.text.viewing": "✏️Editing: {file_name}{file_extension}",
+  "vscord.status.image.large.idle.text": "💤Idling - 疲れた",
+  "vscord.status.image.large.viewing.text": "✏️Editing a {LANG} file",
+  "vscord.status.image.small.notInFile.text": "💤Snoozin...",
+  "vscord.status.buttons.button1.git.active.enabled": false,
+  "vscord.status.buttons.button1.enabled": false,
+  "vscord.status.buttons.button1.git.idle.enabled": false,
+  "vscord.status.buttons.button1.git.inactive.enabled": false,
+  "vscord.status.idle.timeout": 100000000000000000,
+  "vscord.status.idle.check": false,
+  "prettier.quoteProps": "preserve",
+  "material-icon-theme.folders.associations": {},
+  "vsicons.presets.tsOfficial": true,
+  "vsicons.presets.jsOfficial": true,
+  "vsicons.associations.fileDefault.file": null,
+  "material-icon-theme.folders.color": "#c09553",
+  "javascript.preferences.quoteStyle": "double",
+  "typescript.preferences.quoteStyle": "double",
+  "material-icon-theme.languages.associations": {
+    "jinja-html": "html"
+  },
+
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "postcss": "css",
+    "jinja-html": "html"
+  },
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": ["${env:windir}\\Sysnative\\cmd.exe", "${env:windir}\\System32\\cmd.exe"],
+      "args": [],
+      "icon": "terminal-cmd"
+    },
+    "Git Bash": {
+      "source": "Git Bash"
+    },
+    "bash (MSYS2)": {
+      "path": "C:\\msys64\\usr\\bin\\bash.exe",
+      "args": ["--login", "-i"]
+    }
+  },
+  "vscord.status.image.large.notInFile.key": "https://raw.githubusercontent.com/pinje0/vscord/main/assets/icons/idle-{app_id}.jpg",
+  "vscord.status.image.large.notInFile.text": "💤眠たい",
+  "vscord.status.details.text.idle": "💤Idling - 疲れた",
+  "vscord.status.image.small.idle.key": "https://raw.githubusercontent.com/pinje0/pinje0/refs/heads/main/gif/KArrhZL2o7yPggexQX.gif",
+  "vscord.status.image.small.notInFile.key": "https://raw.githubusercontent.com/pinje0/pinje0/refs/heads/main/gif/KArrhZL2o7yPggexQX.gif",
+  "autoimport.absolute": true,
+  "javascript.suggest.autoImports": true,
+  "terminal.integrated.fontSize": 13,
+  "vscord.status.image.large.idle.key": "https://raw.githubusercontent.com/pinje0/vscord/main/assets/icons/idle-{app_id}.jpg",
+  "vscord.status.image.large.debugging.key": "https://raw.githubusercontent.com/pinje0/vscord/main/assets/icons/debugging.png",
+  "vscord.status.image.large.editing.key": "https://raw.githubusercontent.com/pinje0/vscord/main/assets/icons/{lang}.png",
+  "vscord.status.image.large.viewing.key": "https://raw.githubusercontent.com/pinje0/vscord/main/assets/icons/{lang}.png",
+  "vscord.status.image.small.debugging.key": "https://raw.githubusercontent.com/pinje0/vscord/main/assets/icons/debugging.png",
+  "vscord.status.image.small.editing.key": "https://raw.githubusercontent.com/pinje0/vscord/main/assets/icons/{app_id}.png",
+  "vscord.status.image.small.viewing.key": "https://raw.githubusercontent.com/pinje0/vscord/main/assets/icons/{app_id}.png",
+  "glassit.alpha": 245,
+  "editor.stickyScroll.enabled": false,
+  "editor.tabSize": 2,
+  "files.associations": {
+    "*.html": "html",
+    "*.jsx": "javascriptreact",
+    "*.css": "css",
+    "*.php": "php"
+  },
+  "background.enabled": false,
+  "background.autoInstall": false,
+  "background.windowBackgrounds": [
+    "https://raw.githubusercontent.com/pinje0/pinje0/main/vscode-bg/ea60b73b0b8d3a2f14f62236e6face1anobg.png",
+    "c:/Users/ASUS/Pictures/vscode-bg/ea60b73b0b8d3a2f14f62236e6face1anobg.png"
+  ],
+  "background.backgroundOpacity": [0.88, 0.9, 0.9, 0.9],
+  "background.backgroundBlur": ["0", "0", "0", "0"],
+  "codeium.enableConfig": {
+    "*": true
+  },
+  "tailwindCSS.includeLanguages": {
+    "javascript": "javascript",
+    "html": "HTML",
+    "plaintext": "javascript"
+  },
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "codesnap.shutterAction": "copy",
+  "codesnap.boxShadow": "rgba(0, 0, 0, 0)",
+  "codesnap.containerPadding": "0",
+  "codesnap.transparentBackground": true,
+  "background.backgroundSize": ["Manual", "Cover", "Cover", "Cover"],
+  "background.backgroundSizeValue": ["26%", "100%", "100%", "100%"],
+  "background.backgroundAlignment": [
+    "Bottom Right",
+    "Center Center",
+    "Center Center",
+    "Center Center"
+  ],
+  "codeium.enableCodeLens": false,
+  "jsJsxSnippets.settings.semicolon": false,
+  "background.useInvertedOpacity": true,
+  "debug.inlineValues": "on",
+  "debugpy.showPythonInlineValues": true,
+  "wolf.maxLineLength": 150,
+  "intelephense.format.braces": "k&r",
+  "git.openRepositoryInParentFolders": "never",
+  "terminal.integrated.enableMultiLinePasteWarning": false,
+  "prettier.printWidth": 100,
+  "vscord.app.name": "Visual Studio Code",
+  "css.styleSheets": ["https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"],
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "extensions.ignoreRecommendations": true,
+  "python.analysis.aiCodeActions": {},
+  // "workbench.colorCustomizations": {},
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "terminal.integrated.stickyScroll.enabled": false,
+
+  // "background.backgroundSizeValue": ["20%", "20%", "20%", "20%"],
+  // "background.backgroundSize": ["Cover", "Cover", "Cover", "Cover"]
+  // Toggle between terminal and editor focus
+
+  "files.exclude": {
+    "**/vendor": true,
+    "**/node_modules": true,
+    "**/storage": true
+  },
+  "search.exclude": {
+    "**/vendor": true,
+    "**/node_modules": true,
+    "**/storage": true
+  },
+  // "intelephense.files.exclude": ["**/vendor/**", "**/node_modules/**", "**/storage/**"],
+  // "intelephense.environment.includePaths": ["vendor"],
+  // "intelephense.files.associations": ["**/*.php"],
+  // "intelephense.files.maxSize": 1000000
+  "intelephense.diagnostics.undefinedTypes": false,
+  "intelephense.diagnostics.undefinedFunctions": false,
+  "intelephense.diagnostics.undefinedConstants": false,
+  "intelephense.diagnostics.undefinedClassConstants": false,
+  "intelephense.diagnostics.undefinedMethods": false,
+  "intelephense.diagnostics.undefinedProperties": false,
+  "intelephense.diagnostics.undefinedVariables": true,
+  "intelephense.environment.includePaths": ["/Documents/code/herd"],
+  "blade.format.enable": true,
+  "go.survey.prompt": false,
+  // "workbench.editor.showTabs": false
+  // "workbench.editor.showTabs": "multiple",
+  // "window.menuBarVisibility": "compact",
+  // "workbench.activityBar.location": "top",
+
+  // Vscode Setup Look
+  "workbench.editor.showTabs": "multiple",
+  "window.menuBarVisibility": "compact",
+  "workbench.activityBar.location": "top",
+  // "workbench.statusBar.visible": true
+  "workbench.statusBar.visible": false,
+  "workbench.startupEditor": "none",
+  "workbench.tips.enabled": false,
+  "editor.minimap.enabled": true,
+  "breadcrumbs.enabled": true,
+  "workbench.sideBar.location": "right",
+  "workbench.iconTheme": "material-icon-theme",
+  "material-icon-theme.hidesExplorerArrows": false,
+  "workbench.tree.enableStickyScroll": false,
+  // "workbench.tree.renderIndentGuides": "onHover"
+  "workbench.tree.indent": 8,
+  "explorer.compactFolders": false,
+  "explorer.confirmDragAndDrop": true,
+  "explorer.confirmDelete": true,
+  "search.decorations.badges": true,
+  "git.decorations.enabled": true,
+  // "window.customTitleBarVisibility": "never",
+  // "editor.fontFamily": "Dank Mono', 'Inconsolata Nerd Font Mono', Consolas, 'Courier New', monospace"
+  // "editor.fontFamily": "Dank Mono, Inconsolata Nerd Font Mono, Consolas, 'Courier New', monospace",
+  // "terminal.integrated.fontFamily": "Dank Mono, Inconsolata Nerd Font Mono, Consolas, 'Courier New', monospace",
+  // "explorer.fontFamily": "Dank Mono, Inconsolata Nerd Font Mono, Consolas, 'Courier New', monospace"
+  // "editor.fontFamily": "Dank Mono, Inconsolata Nerd Font Mono, Consolas, 'Courier New', monospace",
+  "window.customTitleBarVisibility": "never",
+  "window.titleBarStyle": "custom",
+  // "window.titleBarStyle": "native",
+  // "custom-ui-style.electron": {
+  //   "titleBarStyle": "hiddenInset",
+  //   "trafficLightPosition": {
+  //     "x": 20,
+  //     "y": 16
+  //   }
+  // }
+  "custom-ui-style.stylesheet": {
+    ".notification-toast": "box-shadow: none !important",
+    ".quick-input-widget.show-file-icons": "box-shadow: none !important",
+    ".quick-input-widget": "top: 25vh !important",
+    ".quick-input-list .scrollbar": "display: none",
+    ".monaco-action-bar.quick-input-inline-action-bar": "display: none",
+    ".editor-widget.find-widget": "box-shadow: none; border-radius: 4px",
+    ".quick-input-titlebar": "background: #100B15 !important",
+    ".monaco-workbench .part.editor > .content .editor-group-container > .title.title-border-bottom:after": "display: none",
+    ".monaco-scrollable-element > .shadow.top": "display: none",
+    ".sidebar .title-label": "padding: 0 !important",
+    ".sidebar": "border: none !important",
+    ".monaco-workbench .monaco-list:not(.element-focused):focus:before": "outline: none !important",
+    ".monaco-list-row.focused": "outline: none !important",
+    ".monaco-editor .scroll-decoration": "display: none",
+    ".title-actions": "display: none !important",
+    ".title.show-file-icons .label-container .monaco-icon-label.file-icon": "justify-content: center; padding: 0 !important",
+    ".title .monaco-icon-label:after": "margin-right: 0",
+    // ".monaco-workbench .part.editor > .content .editor-group-container > .title > .label-container > .title-label": "padding-left: 60px",
+    ".title .monaco-icon-label.file-icon": "margin: 0 60px",
+    ".monaco-editor .cursors-layer .cursor": "background-image: linear-gradient(135deg, #ffaffc 10%, #DA70D6 100%)"
+    // ".monaco-editor .cursors-layer .cursor": "background-image: linear-gradient(135deg, #41B883 10%, #3C9C74 100%)"
+  },
+  "custom-ui-style.font.sansSerif": "Dank Mono, Inconsolata Nerd Font Mono, Consolas, 'Courier New', monospace",
+  // "editor.multiCursorModifier": "ctrlCmd",
+  // "editor.cursorBlinking": "solid",
+  // "editor.cursorStyle": "block",
+  // "workbench.colorCustomizations": {
+  //   "editorCursor.background": "#000000"
+  // }
+  "editor.fontFamily": "Dank Mono, Inconsolata Nerd Font Mono, Consolas, 'Courier New', monospace",
+  "editor.fontLigatures": false, // =>
+  "editor.lineHeight": 1.5,
+  // "editor.tokenColorCustomizations": {
+  //   "textMateRules": [
+  //     {
+  //       "scope": "comment",
+  //       "settings": {
+  //         "fontStyle": "italic"
+  //       }
+  //     }
+  //   ]
+  // },
+  "notebook.stickyScroll.enabled": false,
+  "editor.colorDecorators": true
+}
